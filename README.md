@@ -131,7 +131,7 @@ npm run preview
 
 
 [![AmirhosseinBashiri](https://avatars.githubusercontent.com/u/12345678?v=4&s=100)](https://github.com/amirhosseiinbashiri)  
-**Sina Dev**  
+**Amirhosssein Bashiri Dev**  
 Full-Stack Developer
 
 </div>
